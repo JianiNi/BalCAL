@@ -29,7 +29,7 @@ def main():
     parser.add_argument("--batch_size", type=int, default=256)
     parser.add_argument("--epochs", type=int, default=10)
     parser.add_argument("--lamd", type=float, default=0.5, help="Initial gamma; use 0.8 for the earlier public setting")
-    parser.add_argument("--fusion", choices=["probability", "logits"], default="logits")
+    parser.add_argument("--fusion", choices=["probability", "logits"], default="probability")
     parser.add_argument("--batch-scaling", action="store_true", help="Scale ETF loss weights by batch class counts")
     parser.add_argument("--beta", type=float, default=1.0, help="Fixed ETF scale (default: 1)")
     parser.add_argument("--delta", type=float, default=1.0)

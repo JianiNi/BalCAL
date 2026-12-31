@@ -112,7 +112,7 @@ class WideResNet_BalCAL(nn.Module):
                  padding: int = 0,
                  num_input_channels: int = 3,
                  beta: float = 1.0,
-                 fusion: str = "logits", batch_scaling: bool = False):
+                 fusion: str = "probability", batch_scaling: bool = False):
         super().__init__()
         self.padding = padding
         num_channels = [16, 16 * width, 32 * width, 64 * width]

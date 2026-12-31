@@ -22,7 +22,7 @@ python3 src/experiments/00_train_models.py \
 
 Use `CIFAR10`, `CIFAR100` or `SVHN` for `<DATASET>`, an integer for `<SEED>` (1 in the paper) and the target confidence factor δ for `<Delta>`. For CPU training, replace `--accelerator gpu` with `--accelerator cpu --num_workers 0`.
 
-This implementation defaults to logit fusion. Use `--fusion probability` for probability fusion as defined in Eq. (8) of the paper. Use `--batch-scaling` to enable batch-wise ETF weight scaling for training and validation losses.
+By default, BalCAL uses probability fusion as described in Eq. (8). Use `--fusion logits` for logit fusion and `--batch-scaling` to enable batch-wise ETF weight scaling for training and validation losses.
 
 ## Evaluation
 
